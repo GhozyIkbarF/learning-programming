@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tantangan HTML Level 4: Website Pemesanan Tiket Bioskop & Snack</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 820px;
+            margin: 40px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+            color: #222;
+            background-color: #f9fafb;
+        }
+
+        .card {
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 24px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            margin-top: 0;
+            color: #4338ca;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e0e7ff;
+            color: #3730a3;
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+        }
+
+        th,
+        td {
+            border: 1px solid #d1d5db;
+            padding: 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #eef2ff;
+        }
+
+        code {
+            background: #f3f4f6;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: Consolas, monospace;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <span class="badge">LEVEL 4 - ADVANCED FORM &amp; INPUT!</span>
+        <h1>Tantangan HTML #4: Website Pemesanan Tiket Bioskop &amp; Camilan</h1>
+        <p>
+            Selamat datang di Level 4! Jika di Level 3 kamu sudah menguasai input dasar (text, email, radio, checkbox, textarea),
+            sekarang kita akan naik ke level yang lebih nyata dan menantang:
+            <strong>Website Pemesanan Tiket Bioskop Online &amp; Paket Camilan (Cinema Nusantara)</strong>.
+        </p>
+        <p>
+            <strong>Aturan Utama:</strong> Tetap menggunakan <strong>HTML murni</strong> (tanpa CSS dulu), mempertahankan semua tag wajib dari Level 1–3,
+            lalu ditambahkan elemen formulir tingkat lanjut (dropdown bertingkat, fitur pencarian otomatis / datalist, input tanggal &amp; waktu, upload berkas, slider range, dan kata sandi).
+        </p>
+        <p>
+            Kerjakan di file <code>tiket-level-4.html</code>.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Daftar Tag &amp; Fitur Baru Wajib (Level 4)</h2>
+        <p>Di bagian formulir pemesanan, wajib ada elemen-elemen baru berikut:</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Elemen / Fitur Baru</th>
+                    <th>Contoh Penggunaan di Web Bioskop</th>
+                    <th>Tag &amp; Atribut HTML Petunjuk</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td><strong>Dropdown Dikelompokkan</strong><br>(<code>select</code> &amp; <code>optgroup</code>)</td>
+                    <td>Memilih judul film dengan pengelompokan kategori (misal: "Sedang Tayang" dan "Segera Hadir")</td>
+                    <td>
+                        <code>&lt;select name="film"&gt;</code><br>
+                        <code>&lt;optgroup label="Sedang Tayang"&gt;</code><br>
+                        <code>&lt;option value="..."&gt;...&lt;/option&gt;</code>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td><strong>Saran Otomatis (Datalist)</strong><br>(<code>input list</code> &amp; <code>datalist</code>)</td>
+                    <td>Kolom ketik nama kota / cabang bioskop yang memunculkan rekomendasi otomatis saat diketik</td>
+                    <td>
+                        <code>&lt;input list="daftar-kota" name="kota"&gt;</code><br>
+                        <code>&lt;datalist id="daftar-kota"&gt;</code><br>
+                        <code>&lt;option value="Tangerang"&gt;</code>
+                    </td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td><strong>Input Tanggal &amp; Jam</strong><br>(<code>date</code> &amp; <code>time</code>)</td>
+                    <td>Memilih tanggal penayangan film dan jam mulai pertunjukan</td>
+                    <td>
+                        <code>&lt;input type="date" name="tanggal"&gt;</code><br>
+                        <code>&lt;input type="time" name="jam"&gt;</code>
+                    </td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td><strong>Upload Berkas</strong><br>(<code>file</code>)</td>
+                    <td>Mengunggah kartu member / kartu pelajar / bukti transfer</td>
+                    <td><code>&lt;input type="file" name="bukti" accept="image/*"&gt;</code></td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td><strong>Kata Sandi</strong><br>(<code>password</code>)</td>
+                    <td>PIN atau Password akun pemesan dengan batasan panjang karakter</td>
+                    <td><code>&lt;input type="password" minlength="6" maxlength="12"&gt;</code></td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td><strong>Slider Range</strong><br>(<code>range</code>)</td>
+                    <td>Skala ekspektasi film atau tingkat kepedasan bumbu camilan dari nilai 1 sampai 10</td>
+                    <td><code>&lt;input type="range" min="1" max="10" value="5"&gt;</code></td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td><strong>Atribut Input Readonly</strong></td>
+                    <td>Kolom kode kupon otomatis atau biaya admin tetap yang tidak bisa diedit oleh pengguna</td>
+                    <td><code>&lt;input type="text" value="HEMAT2026" readonly&gt;</code></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Tag Sebelumnya yang Tetap Wajib Ada</h2>
+        <ul>
+            <li><strong>Heading bertingkat:</strong> <code>&lt;h1&gt;</code>, <code>&lt;h2&gt;</code>, dan <code>&lt;h3&gt;</code>.</li>
+            <li><strong>Link navigasi internal &amp; eksternal:</strong> Lompat ke <code>#film</code>, <code>#jadwal</code>, <code>#pesan</code>, dan <code>#kontak</code>, link ke file level sebelumnya, serta gambar yang bisa diklik.</li>
+            <li><strong>Paragraf &amp; <code>&lt;br&gt;</code>:</strong> Sinopsis film, panduan pemesanan, dan alamat bioskop.</li>
+            <li><strong>Gambar (<code>&lt;img&gt;</code>):</strong> Minimal 2 ukuran berbeda (poster film besar dan thumbnail di tabel / link).</li>
+            <li><strong>Tabel Kompleks:</strong> Jadwal studio bioskop minimal 4 kolom, ada <code>colspan</code> / <code>rowspan</code>, serta ada <code>&lt;img&gt;</code> &amp; <code>&lt;br&gt;</code> di dalam <code>&lt;td&gt;</code>.</li>
+            <li><strong>Nested List:</strong> Aturan masuk bioskop &amp; daftar fasilitas studio (list di dalam list).</li>
+            <li><strong>Form Standar Level 3:</strong> <code>&lt;form&gt;</code>, <code>&lt;fieldset&gt;</code>, <code>&lt;legend&gt;</code>, input text/email/number, radio, checkbox, textarea, dan button submit/reset.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Struktur Halaman yang Dianjurkan</h2>
+        <ol>
+            <li><strong>Header &amp; Navigasi:</strong> Nama bioskop (<code>&lt;h1&gt;</code>) dan menu lompat cepat ke bagian-bagian halaman.</li>
+            <li><strong>Film Pilihan Minggu Ini:</strong> Poster film (<code>&lt;img&gt;</code>), sinopsis (<code>&lt;p&gt;</code>), genre, dan durasi.</li>
+            <li><strong>Jadwal &amp; Tipe Studio:</strong> Tabel komparasi studio (Regular, IMAX, Velvet Suite) dengan harga dan foto ikon.</li>
+            <li><strong>Tata Tertib Studio:</strong> Daftar bersarang (nested list) berisi aturan usia, makanan luar, dan etika menonton.</li>
+            <li><strong>Formulir Pemesanan Tiket &amp; Paket:</strong>
+                <ul>
+                    <li>Pilih judul film (<code>&lt;select&gt;</code> + <code>&lt;optgroup&gt;</code>)</li>
+                    <li>Pilih kota bioskop (<code>&lt;input list&gt;</code> + <code>&lt;datalist&gt;</code>)</li>
+                    <li>Tanggal &amp; jam tayang (<code>type="date"</code> &amp; <code>type="time"</code>)</li>
+                    <li>Jenis studio (radio) &amp; jumlah tiket (number)</li>
+                    <li>Paket camilan popcorn &amp; minuman (checkbox)</li>
+                    <li>Slider tingkat asin/manis popcorn (<code>type="range"</code>)</li>
+                    <li>Data pemesan: Nama, Email, PIN/Password (<code>type="password"</code>), dan Kode Promo (<code>readonly</code>)</li>
+                    <li>Upload bukti / kartu member (<code>type="file"</code>)</li>
+                    <li>Catatan kursi khusus (<code>&lt;textarea&gt;</code>)</li>
+                    <li>Centang persetujuan &amp; tombol kirim/reset</li>
+                </ul>
+            </li>
+            <li><strong>Footer &amp; Kontak:</strong> Info cabang, link gambar MDN, dan link menuju Level 1, 2, dan 3.</li>
+        </ol>
+        <p><strong>Selamat mencoba tantangan Level 4!</strong> Buka <code>tiket-level-4.html</code> untuk mulai mengerjakan.</p>
+    </div>
+</body>
+
+</html>
