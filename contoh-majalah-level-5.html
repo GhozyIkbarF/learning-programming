@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh Hasil Level 5 - Majalah Teknologi & Hobi</title>
+    <link rel="stylesheet" href="./contoh-majalah-level-5.css">
+</head>
+
+<body>
+    <!-- 1. HEADER & NAVIGASI -->
+    <header class="banner">
+        <h1 id="judul-utama">Majalah Teknologi &amp; Hobi</h1>
+        <p class="subjudul">Inspirasi Belajar Coding &amp; Kreativitas Pelajar</p>
+        <nav class="navigasi">
+            <a href="#artikel">Artikel</a>
+            <a href="#daftar-topik">Topik Populer</a>
+            <a href="#pengumuman">Pengumuman</a>
+            <a href="#langganan">Berlangganan</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. ARTIKEL UTAMA -->
+        <section id="artikel" class="kartu">
+            <h2>Mengapa Belajar CSS Itu Menyenangkan?</h2>
+            <p class="info-penulis">Ditulis oleh Tim Redaksi • Edisi Desember 2026</p>
+            <p>
+                Jika HTML adalah kerangka tulang dari sebuah rumah, maka CSS adalah cat,
+                dekorasi, dan tata ruang yang membuat rumah tersebut nyaman dilihat.
+                Dengan CSS, teks biasa bisa berubah menjadi tipografi yang rapi dan mudah dibaca.
+            </p>
+        </section>
+
+        <!-- 3. DAFTAR TOPIK -->
+        <section id="daftar-topik" class="kartu">
+            <h2>Topik Populer Bulan Ini</h2>
+            <ul class="list-topik">
+                <li>Cara Kerja Inheritance (Pewarisan) di CSS</li>
+                <li>Memahami Specificity: ID vs Class vs Element</li>
+                <li>Menghias Tombol dengan Pseudo-class :hover</li>
+                <li>Mengatur Background Gambar Tanpa Pecah</li>
+            </ul>
+        </section>
+
+        <!-- 4. UJI SPECIFICITY -->
+        <section id="pengumuman" class="kartu">
+            <h2>Papan Pengumuman Redaksi</h2>
+            <p id="pengumuman-penting" class="pengumuman">
+                Pengumuman Penting: Lomba desain web HTML + CSS akan dibuka minggu depan!
+                Warna merah marun ini muncul karena aturan ID (#pengumuman-penting) lebih kuat dari Class dan Tag.
+            </p>
+        </section>
+
+        <!-- 5. FORM SINGKAT -->
+        <section id="langganan" class="kartu">
+            <h2>Berlangganan Buletin</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="email-buletin">Email Kamu:</label><br>
+                    <input type="email" id="email-buletin" placeholder="nama@email.com" required>
+                </p>
+                <button type="submit" class="tombol">Ikuti Sekarang</button>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>

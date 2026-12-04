@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tantangan Level 5: HTML + CSS Dasar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 820px;
+            margin: 40px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+            color: #222;
+            background-color: #f9fafb;
+        }
+
+        .card {
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 24px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            margin-top: 0;
+            color: #be185d;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #fce7f3;
+            color: #9d174d;
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+        }
+
+        th,
+        td {
+            border: 1px solid #d1d5db;
+            padding: 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #fdf2f8;
+        }
+
+        code {
+            background: #f3f4f6;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: Consolas, monospace;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <span class="badge">LEVEL 5 - MASUK KE CSS!</span>
+        <h1>Tantangan #5: Website Majalah Mini (HTML + CSS)</h1>
+        <p>
+            Selamat sudah lulus semua tantangan HTML murni (Level 1–4)! Di Level 5 ini, kamu mulai
+            menghias halaman web menggunakan <strong>CSS Eksternal</strong> (file <code>.css</code> terpisah)
+            yang dihubungkan ke HTML memakai tag <code>&lt;link rel="stylesheet" href="..."&gt;</code>.
+        </p>
+        <p>
+            <strong>Tema Website:</strong> Majalah Mini / Blog Hobi &amp; Teknologi.<br>
+            <strong>File Pengerjaan:</strong> <code>majalah-level-5.html</code> dan <code>majalah-level-5.css</code>.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>6 Materi CSS Wajib yang Harus Diterapkan</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Materi CSS</th>
+                    <th>Tugas yang Harus Kamu Buat</th>
+                    <th>Properti / Contoh CSS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td><strong>Background</strong></td>
+                    <td>
+                        - Beri warna latar belakang pada <code>body</code>.<br>
+                        - Beri <strong>gambar latar</strong> (<code>background-image</code>) pada bagian header/banner menggunakan <code>./ayam.jpg</code>, atur agar tidak berulang dan posisinya rapi.
+                    </td>
+                    <td>
+                        <code>background-color</code>,<br>
+                        <code>background-image: url('./ayam.jpg')</code>,<br>
+                        <code>background-repeat: no-repeat</code>,<br>
+                        <code>background-size: cover</code>,<br>
+                        <code>background-position: center</code>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td><strong>Font &amp; Text Styling</strong></td>
+                    <td>
+                        - Atur jenis huruf, ukuran, ketebalan, dan warna teks.<br>
+                        - Gunakan perataan teks, garis bawah/hilangkan garis bawah link, huruf kapital (<code>uppercase</code>), jarak antar huruf, dan tinggi baris.
+                    </td>
+                    <td>
+                        <code>font-family</code>, <code>font-size</code>,<br>
+                        <code>font-weight</code>, <code>font-style</code>,<br>
+                        <code>text-align</code>, <code>text-decoration</code>,<br>
+                        <code>text-transform</code>, <code>letter-spacing</code>,<br>
+                        <code>line-height</code>
+                    </td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td><strong>Selector</strong></td>
+                    <td>
+                        Gunakan minimal 4 jenis selector berbeda:<br>
+                        1. <strong>Element</strong> (contoh: <code>h2</code>, <code>p</code>)<br>
+                        2. <strong>Class</strong> (contoh: <code>.kartu</code>)<br>
+                        3. <strong>ID</strong> (contoh: <code>#judul-utama</code>)<br>
+                        4. <strong>Descendant</strong> (contoh: <code>.navigasi a</code>)
+                    </td>
+                    <td>
+                        <code>p { ... }</code>,<br>
+                        <code>.kartu { ... }</code>,<br>
+                        <code>#judul-utama { ... }</code>,<br>
+                        <code>.navigasi a { ... }</code>
+                    </td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td><strong>Pseudo-class</strong></td>
+                    <td>
+                        Buat elemen bereaksi saat disentuh atau dipilih:<br>
+                        - Link/tombol berubah warna saat kursor di atasnya (<code>:hover</code>).<br>
+                        - Input berubah warna border saat diklik/diketik (<code>:focus</code>).<br>
+                        - Baris list ganjil/genap berbeda warna (<code>:nth-child(even)</code>).
+                    </td>
+                    <td>
+                        <code>a:hover</code>, <code>button:hover</code>,<br>
+                        <code>input:focus</code>,<br>
+                        <code>li:nth-child(even)</code>,<br>
+                        <code>li:first-child</code>
+                    </td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td><strong>Inheritance (Pewarisan)</strong></td>
+                    <td>
+                        Atur <code>font-family</code> dan <code>color</code> pada <code>body</code>, lalu buktikan bahwa elemen di dalamnya (<code>p</code>, <code>li</code>) otomatis ikut mewarisi gaya tersebut tanpa ditulis ulang. Gunakan juga <code>color: inherit;</code> pada tag <code>a</code>.
+                    </td>
+                    <td>
+                        <code>body { font-family: ...; color: ...; }</code><br>
+                        <code>a { color: inherit; }</code>
+                    </td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td><strong>Specificity (Prioritas)</strong></td>
+                    <td>
+                        Buat satu paragraf pengumuman yang ditarget oleh <strong>3 aturan sekaligus</strong>: tag <code>p</code>, class <code>.pengumuman</code>, dan ID <code>#pengumuman-penting</code> dengan warna berbeda. Buktikan bahwa aturan <strong>ID menang</strong> atas Class dan Tag!
+                    </td>
+                    <td>
+                        <code>p { color: gray; }</code><br>
+                        <code>.pengumuman { color: blue; }</code><br>
+                        <code>#pengumuman-penting { color: red; }</code>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Aturan Pengerjaan</h2>
+        <ol>
+            <li>Buka file <code>majalah-level-5.html</code> dan <code>majalah-level-5.css</code>.</li>
+            <li>Jangan menulis CSS di dalam file HTML (hindari <code>&lt;style&gt;</code> dan atribut <code>style="..."</code>). Semua CSS wajib ditulis di <code>majalah-level-5.css</code>.</li>
+            <li>Pastikan tag <code>&lt;link rel="stylesheet" href="./majalah-level-5.css"&gt;</code> sudah terpasang di dalam <code>&lt;head&gt;</code>.</li>
+        </ol>
+        <p><strong>Selamat belajar CSS!</strong></p>
+    </div>
+</body>
+
+</html>

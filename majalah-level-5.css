@@ -1,0 +1,67 @@
+/*
+    TANTANGAN CSS LEVEL 5
+    Tulis kode CSS kamu di file ini!
+*/
+
+/* 1. INHERITANCE (Pewarisan)
+   Atur font-family, color, line-height, dan background-color pada body.
+   Semua teks di dalam halaman akan otomatis mewarisi font dan warna ini. */
+body {
+    /* TODO: isi background-color, font-family, color, dan line-height */
+}
+
+/* 2. BACKGROUND & TEXT STYLING PADA HEADER
+   Gunakan background-image: url('./ayam.jpg'), background-size, background-position,
+   background-repeat, serta warna teks yang kontras. */
+.banner {
+    /* TODO: isi background-image, background-size, background-position, padding, text-align */
+}
+
+/* 3. SELECTOR ID & TEXT TRANSFORM
+   Atur #judul-utama dengan font-size besar, text-transform: uppercase, dan letter-spacing */
+#judul-utama {
+    /* TODO: isi styling judul utama */
+}
+
+/* 4. DESCENDANT SELECTOR & INHERITANCE PADA LINK
+   Hilangkan garis bawah link (text-decoration: none) dan gunakan color: inherit */
+.navigasi a {
+    /* TODO: isi text-decoration, color: inherit, font-weight, margin */
+}
+
+/* 5. PSEUDO-CLASS (:hover, :focus, :first-child, :nth-child) */
+.navigasi a:hover {
+    /* TODO: ubah warna atau tambahkan text-decoration: underline saat kursor di atas link */
+}
+
+.list-topik li:first-child {
+    /* TODO: buat item pertama tampil berbeda (misal font-weight: bold) */
+}
+
+.list-topik li:nth-child(even) {
+    /* TODO: beri background-color berbeda untuk baris genap */
+}
+
+input:focus {
+    /* TODO: ubah warna border atau background saat input diklik */
+}
+
+.tombol:hover {
+    /* TODO: ubah warna tombol saat disentuh kursor */
+}
+
+/* 6. SPECIFICITY (Prioritas Selector)
+   Ketiga aturan di bawah ini menarget paragraf pengumuman yang sama.
+   Lihat warna mana yang menang di browser! */
+p {
+    color: #333333;
+}
+
+.pengumuman {
+    color: blue;
+}
+
+#pengumuman-penting {
+    color: crimson;
+    font-weight: bold;
+}

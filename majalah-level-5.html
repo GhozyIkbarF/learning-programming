@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 5 - Majalah Mini HTML & CSS</title>
+    <!-- Menghubungkan file HTML dengan CSS eksternal -->
+    <link rel="stylesheet" href="./majalah-level-5.css">
+</head>
+
+<body>
+    <!--
+        TANTANGAN LEVEL 5: HTML + CSS DASAR
+        Lengkapi struktur HTML di bawah ini, lalu hias di file majalah-level-5.css!
+    -->
+
+    <!-- 1. HEADER & NAVIGASI (Untuk Background Image, Font Styling, Descendant Selector, :hover) -->
+    <header class="banner">
+        <h1 id="judul-utama">Majalah Teknologi &amp; Hobi</h1>
+        <p class="subjudul">Inspirasi Belajar Coding &amp; Kreativitas Pelajar</p>
+        <nav class="navigasi">
+            <a href="#artikel">Artikel</a>
+            <a href="#daftar-topik">Topik Populer</a>
+            <a href="#pengumuman">Pengumuman</a>
+            <a href="#langganan">Berlangganan</a>
+        </nav>
+    </header>
+
+    <!-- 2. ARTIKEL UTAMA (Untuk Inheritance & Text Styling) -->
+    <main>
+        <section id="artikel" class="kartu">
+            <h2>Mengapa Belajar CSS Itu Menyenangkan?</h2>
+            <p class="info-penulis">Ditulis oleh Tim Redaksi • Edisi Desember 2026</p>
+            <p>
+                Jika HTML adalah kerangka tulang dari sebuah rumah, maka CSS adalah cat,
+                dekorasi, dan tata ruang yang membuat rumah tersebut nyaman dilihat.
+                Dengan CSS, teks biasa bisa berubah menjadi tipografi yang rapi dan mudah dibaca.
+            </p>
+        </section>
+
+        <!-- 3. DAFTAR TOPIK (Untuk Pseudo-class :first-child & :nth-child) -->
+        <section id="daftar-topik" class="kartu">
+            <h2>Topik Populer Bulan Ini</h2>
+            <ul class="list-topik">
+                <li>Cara Kerja Inheritance (Pewarisan) di CSS</li>
+                <li>Memahami Specificity: ID vs Class vs Element</li>
+                <li>Menghias Tombol dengan Pseudo-class :hover</li>
+                <li>Mengatur Background Gambar Tanpa Pecah</li>
+            </ul>
+        </section>
+
+        <!-- 4. UJI SPECIFICITY (Ditarget oleh p, .pengumuman, dan #pengumuman-penting) -->
+        <section id="pengumuman" class="kartu">
+            <h2>Papan Pengumuman Redaksi</h2>
+            <p id="pengumuman-penting" class="pengumuman">
+                Pengumuman Penting: Lomba desain web HTML + CSS akan dibuka minggu depan!
+                Pastikan warna teks ini mengikuti aturan ID (#pengumuman-penting), bukan class atau tag.
+            </p>
+        </section>
+
+        <!-- 5. FORM SINGKAT (Untuk Pseudo-class :focus dan button:hover) -->
+        <section id="langganan" class="kartu">
+            <h2>Berlangganan Buletin</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="email-buletin">Email Kamu:</label><br>
+                    <input type="email" id="email-buletin" placeholder="nama@email.com" required>
+                </p>
+                <button type="submit" class="tombol">Ikuti Sekarang</button>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>
